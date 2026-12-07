@@ -2,6 +2,12 @@
 
 Linux workflow for scanning film with a **Plustek OpticFilm 7500i** through SANE's `genesys` backend. It creates 16-bit RGB TIFFs at 3600 or 7200 dpi and can use an infrared pass for dust and scratch removal.
 
+## Why this exists
+
+I got tired of using Plustek's software and drivers on Windows. The workflow was cumbersome, slow, and difficult to automate. When SilverFast started locking up the entire computer during scans, it was the last straw.
+
+This project replaces that experience with a transparent, scriptable Linux pipeline built from standard command-line tools. It keeps the raw captures, makes each processing step reproducible, and supports unattended or repeatable scanning without depending on proprietary scanning software.
+
 ## Pipeline
 
 ```text
